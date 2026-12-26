@@ -1,0 +1,202 @@
+{
+  "meta": {
+    "url": "https://www.sports.ru/football/tournament/rfpl/table/",
+    "source": "network",
+    "fetchedAt": "2026-12-26T19:50:41.167Z",
+    "totalCollected": 16
+  },
+  "teams": [
+    {
+      "position": 1,
+      "team": "Динамо",
+      "played": 17,
+      "wins": 11,
+      "draws": 3,
+      "losses": 3,
+      "goalsFor": 27,
+      "goalsAgainst": 15,
+      "goalDifference": 12,
+      "points": 36
+    },
+    {
+      "position": 2,
+      "team": "Зенит",
+      "played": 17,
+      "wins": 11,
+      "draws": 2,
+      "losses": 4,
+      "goalsFor": 38,
+      "goalsAgainst": 20,
+      "goalDifference": 18,
+      "points": 35
+    },
+    {
+      "position": 3,
+      "team": "Краснодар",
+      "played": 17,
+      "wins": 8,
+      "draws": 7,
+      "losses": 2,
+      "goalsFor": 28,
+      "goalsAgainst": 20,
+      "goalDifference": 8,
+      "points": 31
+    },
+    {
+      "position": 4,
+      "team": "Спартак",
+      "played": 17,
+      "wins": 9,
+      "draws": 4,
+      "losses": 4,
+      "goalsFor": 29,
+      "goalsAgainst": 15,
+      "goalDifference": 14,
+      "points": 31
+    },
+    {
+      "position": 5,
+      "team": "ЦСКА",
+      "played": 17,
+      "wins": 7,
+      "draws": 5,
+      "losses": 5,
+      "goalsFor": 28,
+      "goalsAgainst": 29,
+      "goalDifference": -1,
+      "points": 26
+    },
+    {
+      "position": 6,
+      "team": "Рубин",
+      "played": 17,
+      "wins": 6,
+      "draws": 6,
+      "losses": 5,
+      "goalsFor": 20,
+      "goalsAgainst": 20,
+      "goalDifference": 0,
+      "points": 24
+    },
+    {
+      "position": 7,
+      "team": "Балтика",
+      "played": 17,
+      "wins": 6,
+      "draws": 6,
+      "losses": 5,
+      "goalsFor": 21,
+      "goalsAgainst": 16,
+      "goalDifference": 5,
+      "points": 24
+    },
+    {
+      "position": 8,
+      "team": "Ростов",
+      "played": 17,
+      "wins": 6,
+      "draws": 6,
+      "losses": 5,
+      "goalsFor": 24,
+      "goalsAgainst": 22,
+      "goalDifference": 2,
+      "points": 24
+    },
+    {
+      "position": 9,
+      "team": "Крылья Советов",
+      "played": 17,
+      "wins": 5,
+      "draws": 7,
+      "losses": 5,
+      "goalsFor": 21,
+      "goalsAgainst": 24,
+      "goalDifference": -3,
+      "points": 22
+    },
+    {
+      "position": 10,
+      "team": "Локомотив",
+      "played": 17,
+      "wins": 4,
+      "draws": 6,
+      "losses": 7,
+      "goalsFor": 21,
+      "goalsAgainst": 24,
+      "goalDifference": -3,
+      "points": 18
+    },
+    {
+      "position": 11,
+      "team": "Оренбург",
+      "played": 17,
+      "wins": 3,
+      "draws": 9,
+      "losses": 5,
+      "goalsFor": 16,
+      "goalsAgainst": 19,
+      "goalDifference": -3,
+      "points": 18
+    },
+    {
+      "position": 12,
+      "team": "Ахмат",
+      "played": 17,
+      "wins": 4,
+      "draws": 6,
+      "losses": 7,
+      "goalsFor": 20,
+      "goalsAgainst": 23,
+      "goalDifference": -3,
+      "points": 18
+    },
+    {
+      "position": 13,
+      "team": "Родина",
+      "played": 17,
+      "wins": 5,
+      "draws": 3,
+      "losses": 9,
+      "goalsFor": 24,
+      "goalsAgainst": 34,
+      "goalDifference": -10,
+      "points": 18
+    },
+    {
+      "position": 14,
+      "team": "Динамо Махачкала",
+      "played": 17,
+      "wins": 5,
+      "draws": 2,
+      "losses": 10,
+      "goalsFor": 20,
+      "goalsAgainst": 31,
+      "goalDifference": -11,
+      "points": 17
+    },
+    {
+      "position": 15,
+      "team": "Акрон",
+      "played": 17,
+      "wins": 2,
+      "draws": 7,
+      "losses": 8,
+      "goalsFor": 18,
+      "goalsAgainst": 31,
+      "goalDifference": -13,
+      "points": 13
+    },
+    {
+      "position": 16,
+      "team": "Факел",
+      "played": 17,
+      "wins": 2,
+      "draws": 5,
+      "losses": 10,
+      "goalsFor": 13,
+      "goalsAgainst": 25,
+      "goalDifference": -12,
+      "points": 11
+    }
+  ]
+}

@@ -1,12 +1,5 @@
 import * as cheerio from 'cheerio';
 
-/**
- * Преобразует текстовое значение целого числа (включая разницу мячей со знаком + или -)
- * в целое число JavaScript. Возвращает null, если значение пустое или не является числом.
- *
- * @param {string} raw
- * @returns {number | null}
- */
 export function parseIntValue(raw) {
   if (raw == null) return null;
   const cleaned = String(raw)
@@ -19,15 +12,9 @@ export function parseIntValue(raw) {
   return Number.isFinite(value) ? value : null;
 }
 
-/**
- * Парсит HTML-таблицу турнирного положения команд РПЛ с сайта Sports.ru с помощью Cheerio.
- *
- * @param {string} html - Исходный HTML-код страницы.
- * @returns {{ headers: string[], teams: Array<object>, skippedRows: number }}
- */
 export function parseStandingsHtml(html) {
   const $ = cheerio.load(html);
-  const table = $('table').first();
+  const table = $('table.stat-table').first();
 
   if (!table.length) {
     throw new Error('На странице не найдена HTML-таблица турнирного положения команд.');

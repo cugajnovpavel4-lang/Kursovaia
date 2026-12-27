@@ -1,8 +1,8 @@
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { DEFAULT_URL, fetchPageHtml } from './fetcher.js';
-import { parseStandingsHtml } from './parser.js';
-import { exportResults } from './exporter.js';
+import { DEFAULT_URL, fetchPageHtml } from './loader.js';
+import { parseStandingsHtml } from './tableParser.js';
+import { exportResults } from './jsonWriter.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const PROJECT_ROOT = path.resolve(__dirname, '..');

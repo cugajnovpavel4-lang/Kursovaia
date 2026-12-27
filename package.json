@@ -3,9 +3,9 @@
   "version": "1.0.0",
   "description": "Парсер сбора статистических данных турнирной таблицы РПЛ (Sports.ru) на JavaScript (Node.js + Cheerio)",
   "type": "module",
-  "main": "src/index.js",
+  "main": "src/main.js",
   "scripts": {
-    "start": "node src/index.js"
+    "start": "node src/main.js"
   },
   "keywords": [
     "parser",
